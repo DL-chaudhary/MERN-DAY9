@@ -1,0 +1,39 @@
+   .box{
+    height:100px;
+    width:100px;
+    background-color: brown;
+    animation:redBox 3s ease-in infinite;
+    /* ease-in,ease-out  ease-in-out*/
+   }
+ @keyframes redBox{
+    0%{
+        background-color: blue;
+        margin-left:300px;
+    }
+    50%{
+background-color: green;
+margin-left:600px;
+    }
+    100%{
+background-color: yellow;
+margin-left: 700px;
+    }
+}  
+
+
+  p{
+    animation:textMove 2s ease-in;
+}
+@keyframes textMove{
+    0%{
+        color:red;
+        margin-left:300px;
+    }
+    50%{
+        background-color: yellow;
+    }
+    70%{
+        background-color: blueviolet;
+    }
+}  
+  
